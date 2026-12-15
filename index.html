@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA EDUCATION — Kelajagingni Bugun Boshla</title>
+    <link rel="icon" type="image/png" href="https://img.icons8.com/fluency/48/graduation-cap.png">
+    <link rel="apple-touch-icon" href="https://img.icons8.com/fluency/96/graduation-cap.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="preloader" class="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-brand">
+                <span class="brand-mark"><i class="ri-compass-3-fill"></i></span>
+                <span class="brand-text">NOVA EDUCATION</span>
+            </div>
+            <div class="preloader-counter">
+                <span id="loaderPercent">0</span><span class="loader-unit">%</span>
+            </div>
+            <div class="preloader-track">
+                <div id="loaderBar" class="preloader-bar"></div>
+            </div>
+            <p id="loaderStatus" class="preloader-status">
+                <i class="ri-loader-4-line spin-icon"></i>
+                <span>Platforma yuklanmoqda...</span>
+            </p>
+        </div>
+    </div>
+
+    <div id="scrollProgress" class="scroll-progress"></div>
+
+    <header id="navbar" class="navbar">
+        <div class="container navbar-inner">
+            <a href="#home" class="brand">
+                <span class="brand-mark"><i class="ri-compass-3-fill"></i></span>
+                <span class="brand-text">NOVA EDUCATION</span>
+            </a>
+
+            <nav id="navMenu" class="nav-menu">
+                <a href="#home" class="nav-link active">
+                    <i class="ri-home-5-line"></i>
+                    <span>Bosh sahifa</span>
+                </a>
+                <a href="#courses" class="nav-link">
+                    <i class="ri-book-open-line"></i>
+                    <span>Kurslar</span>
+                </a>
+                <a href="#results" class="nav-link">
+                    <i class="ri-trophy-line"></i>
+                    <span>Natijalar</span>
+                </a>
+                <a href="#mentors" class="nav-link">
+                    <i class="ri-user-star-line"></i>
+                    <span>Ustozlar</span>
+                </a>
+                <a href="#method" class="nav-link">
+                    <i class="ri-flow-chart"></i>
+                    <span>Metodika</span>
+                </a>
+                <a href="#reviews" class="nav-link">
+                    <i class="ri-chat-quote-line"></i>
+                    <span>Fikrlar</span>
+                </a>
+                <a href="#pricing" class="nav-link">
+                    <i class="ri-price-tag-3-line"></i>
+                    <span>Tariflar</span>
+                </a>
+                <a href="#contact" class="nav-link">
+                    <i class="ri-map-pin-2-line"></i>
+                    <span>Aloqa</span>
+                </a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="savedBtn" class="icon-btn" type="button" aria-label="Saqlangan kurslar">
+                    <i class="ri-bookmark-3-line"></i>
+                    <span id="savedCount" class="badge-count">0</span>
+                </button>
+                <button id="themeToggle" class="icon-btn" type="button" aria-label="Rejimni almashtirish">
+                    <i class="ri-moon-line"></i>
+                </button>
+                <a href="#contact" class="btn btn-dark btn-nav">
+                    <span>Bepul sinov darsi</span>
+                    <i class="ri-arrow-right-line"></i>
+                </a>
+                <button id="navToggle" class="icon-btn mobile-toggle" type="button" aria-label="Menyu">
+                    <i class="ri-menu-3-line"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-scroll-zone">
+            <div class="hero">
+                <div class="container hero-container">
+                    <div class="hero-stage">
+                        <div id="heroHeadline" class="hero-headline-wrap">
+                            <h1 class="hero-title">
+                                <span class="title-row">KELAJAGINGNI</span>
+                                <span class="title-row">BUGUN BOSHLA</span>
+                            </h1>
+                        </div>
+
+                        <div id="heroSvgWrap" class="hero-svg-layer">
+                            <svg class="hero-svg" viewBox="0 0 920 540" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nova Education kitoblar, qalamdon va shisha arka kompozitsiyasi">
+                                <defs>
+                                    <filter id="softShadowBlur" x="-20%" y="-20%" width="140%" height="140%">
+                                        <feGaussianBlur stdDeviation="12"/>
+                                    </filter>
+                                    <filter id="tightShadowBlur" x="-20%" y="-20%" width="140%" height="140%">
+                                        <feGaussianBlur stdDeviation="5"/>
+                                    </filter>
+                                    <filter id="blueGlowBlur" x="-30%" y="-30%" width="160%" height="160%">
+                                        <feGaussianBlur stdDeviation="14"/>
+                                    </filter>
+
+                                    <linearGradient id="glassBodyGrad" x1="480" y1="68" x2="725" y2="492" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+                                        <stop offset="28%" stop-color="#D7DCE6" stop-opacity="0.22"/>
+                                        <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+                                        <stop offset="82%" stop-color="#B8C2D4" stop-opacity="0.26"/>
+                                        <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+                                    </linearGradient>
+                                    <linearGradient id="glassOuterStroke" x1="490" y1="70" x2="720" y2="490" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+                                        <stop offset="32%" stop-color="#3E4554" stop-opacity="0.42"/>
+                                        <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+                                        <stop offset="100%" stop-color="#222630" stop-opacity="0.38"/>
+                                    </linearGradient>
+                                    <linearGradient id="glassInnerStroke" x1="510" y1="115" x2="682" y2="490" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#1A1E26" stop-opacity="0.45"/>
+                                        <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+                                        <stop offset="100%" stop-color="#1A1E26" stop-opacity="0.32"/>
+                                    </linearGradient>
+
+                                    <linearGradient id="cupGrad" x1="162" y1="390" x2="278" y2="390" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#D9D2C5"/>
+                                        <stop offset="28%" stop-color="#F5F1E9"/>
+                                        <stop offset="62%" stop-color="#E6DFD2"/>
+                                        <stop offset="100%" stop-color="#BFB6A7"/>
+                                    </linearGradient>
+                                    <linearGradient id="cupRimGrad" x1="162" y1="298" x2="278" y2="298" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#EAE4D9"/>
+                                        <stop offset="50%" stop-color="#FDFBF7"/>
+                                        <stop offset="100%" stop-color="#CFC6B8"/>
+                                    </linearGradient>
+                                    <linearGradient id="penDarkGrad" x1="0" y1="0" x2="1" y2="0">
+                                        <stop offset="0%" stop-color="#3A3E48"/>
+                                        <stop offset="35%" stop-color="#1B1D23"/>
+                                        <stop offset="75%" stop-color="#0D0F13"/>
+                                        <stop offset="100%" stop-color="#2B2F38"/>
+                                    </linearGradient>
+                                    <linearGradient id="metalGrad" x1="0" y1="0" x2="1" y2="0">
+                                        <stop offset="0%" stop-color="#8B909B"/>
+                                        <stop offset="45%" stop-color="#F4F6FA"/>
+                                        <stop offset="100%" stop-color="#6B707B"/>
+                                    </linearGradient>
+                                    <linearGradient id="pencilBodyGrad" x1="0" y1="0" x2="1" y2="0">
+                                        <stop offset="0%" stop-color="#D17B0E"/>
+                                        <stop offset="36%" stop-color="#F8B93D"/>
+                                        <stop offset="72%" stop-color="#E5951A"/>
+                                        <stop offset="100%" stop-color="#B86807"/>
+                                    </linearGradient>
+                                    <linearGradient id="pencilWoodGrad" x1="0" y1="0" x2="1" y2="0">
+                                        <stop offset="0%" stop-color="#D7AE7D"/>
+                                        <stop offset="50%" stop-color="#F2D7B2"/>
+                                        <stop offset="100%" stop-color="#C69967"/>
+                                    </linearGradient>
+
+                                    <linearGradient id="bookBottomSpine" x1="395" y1="436" x2="395" y2="494" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#343840"/>
+                                        <stop offset="18%" stop-color="#202329"/>
+                                        <stop offset="78%" stop-color="#131519"/>
+                                        <stop offset="100%" stop-color="#0A0B0E"/>
+                                    </linearGradient>
+                                    <linearGradient id="bookBlueSpine" x1="405" y1="380" x2="405" y2="436" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#3572FF"/>
+                                        <stop offset="18%" stop-color="#114BF7"/>
+                                        <stop offset="82%" stop-color="#0731BA"/>
+                                        <stop offset="100%" stop-color="#052491"/>
+                                    </linearGradient>
+                                    <linearGradient id="bookTopSpine" x1="414" y1="326" x2="414" y2="380" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#3B3F48"/>
+                                        <stop offset="20%" stop-color="#22252C"/>
+                                        <stop offset="82%" stop-color="#14161B"/>
+                                        <stop offset="100%" stop-color="#0B0C10"/>
+                                    </linearGradient>
+                                    <linearGradient id="pageBlockGrad" x1="530" y1="330" x2="670" y2="330" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#CFC2AC"/>
+                                        <stop offset="14%" stop-color="#EAE0CE"/>
+                                        <stop offset="68%" stop-color="#F4ECDC"/>
+                                        <stop offset="100%" stop-color="#D5C8B3"/>
+                                    </linearGradient>
+                                    <linearGradient id="pageShadowTop" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#000000" stop-opacity="0.28"/>
+                                        <stop offset="35%" stop-color="#000000" stop-opacity="0.04"/>
+                                        <stop offset="100%" stop-color="#000000" stop-opacity="0.12"/>
+                                    </linearGradient>
+                                    <linearGradient id="openCoverGrad" x1="215" y1="324" x2="710" y2="324" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#0932B8"/>
+                                        <stop offset="35%" stop-color="#1654FF"/>
+                                        <stop offset="50%" stop-color="#06268F"/>
+                                        <stop offset="68%" stop-color="#1857FF"/>
+                                        <stop offset="100%" stop-color="#082FB0"/>
+                                    </linearGradient>
+
+                                    <linearGradient id="pageLeftOuter" x1="230" y1="240" x2="452" y2="320" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#F7EFE0"/>
+                                        <stop offset="72%" stop-color="#E5D6BE"/>
+                                        <stop offset="100%" stop-color="#B9A383"/>
+                                    </linearGradient>
+                                    <linearGradient id="pageRightOuter" x1="686" y1="240" x2="452" y2="320" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#F3E7D4"/>
+                                        <stop offset="72%" stop-color="#DECBB0"/>
+                                        <stop offset="100%" stop-color="#AD9776"/>
+                                    </linearGradient>
+                                    <linearGradient id="flipLeafA" x1="640" y1="186" x2="452" y2="320" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#FFFDF8"/>
+                                        <stop offset="62%" stop-color="#F5E9D6"/>
+                                        <stop offset="92%" stop-color="#D7C3A4"/>
+                                        <stop offset="100%" stop-color="#A68E6B"/>
+                                    </linearGradient>
+                                    <linearGradient id="flipLeafB" x1="636" y1="194" x2="452" y2="320" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#FBF5E8"/>
+                                        <stop offset="64%" stop-color="#EEDEC5"/>
+                                        <stop offset="92%" stop-color="#D1BA97"/>
+                                        <stop offset="100%" stop-color="#9E8562"/>
+                                    </linearGradient>
+
+                                    <linearGradient id="crystalBright" x1="640" y1="386" x2="700" y2="442" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#7CB5FF"/>
+                                        <stop offset="100%" stop-color="#1E60FF"/>
+                                    </linearGradient>
+                                    <linearGradient id="crystalMid" x1="650" y1="412" x2="734" y2="476" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#1956FA"/>
+                                        <stop offset="100%" stop-color="#072BB0"/>
+                                    </linearGradient>
+                                    <linearGradient id="crystalDeep" x1="686" y1="436" x2="744" y2="494" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0%" stop-color="#0A33CC"/>
+                                        <stop offset="100%" stop-color="#031259"/>
+                                    </linearGradient>
+                                </defs>
+
+                                <g class="svg-shadows">
+                                    <ellipse cx="458" cy="499" rx="318" ry="22" fill="#17140E" fill-opacity="0.16" filter="url(#softShadowBlur)"/>
+                                    <ellipse cx="220" cy="492" rx="68" ry="10" fill="#17140E" fill-opacity="0.18" filter="url(#tightShadowBlur)"/>
+                                    <ellipse cx="455" cy="496" rx="224" ry="11" fill="#101116" fill-opacity="0.28" filter="url(#tightShadowBlur)"/>
+                                    <ellipse cx="690" cy="498" rx="64" ry="14" fill="#0A45FF" fill-opacity="0.26" filter="url(#blueGlowBlur)"/>
+                                    <ellipse cx="690" cy="496" rx="46" ry="7" fill="#041559" fill-opacity="0.34" filter="url(#tightShadowBlur)"/>
+                                </g>
+
+                                <g class="svg-glass-arch">
+                                    <path d="M 498 258 L 498 186 C 498 76, 708 76, 708 186 L 708 486 L 664 486 L 664 190 C 664 128, 542 128, 542 190 L 542 258 Z" fill="url(#glassBodyGrad)" stroke="url(#glassOuterStroke)" stroke-width="2.2"/>
+                                    <path d="M 507 248 L 507 187 C 507 91, 699 91, 699 187 L 699 482" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="4.5" stroke-linecap="round"/>
+                                    <path d="M 534 248 L 534 190 C 534 118, 672 118, 672 190 L 672 482" stroke="url(#glassInnerStroke)" stroke-width="3" stroke-linecap="round"/>
+                                    <path d="M 521 154 C 556 105, 650 105, 686 154" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="3.2" stroke-linecap="round"/>
+                                    <path d="M 684 212 L 684 468" stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="5" stroke-linecap="round"/>
+                                    <path d="M 696 226 L 696 472" stroke="#181C24" stroke-opacity="0.2" stroke-width="2" stroke-linecap="round"/>
+                                </g>
+
+                                <g class="svg-pencil-cup">
+                                    <g transform="rotate(-21 196 308)">
+                                        <rect x="176" y="168" width="14" height="156" rx="4" fill="url(#penDarkGrad)"/>
+                                        <polygon points="176,168 183,146 190,168" fill="#23262E"/>
+                                        <polygon points="180.5,154 183,146 185.5,154" fill="#0B0C10"/>
+                                        <rect x="176" y="198" width="14" height="4" fill="url(#metalGrad)"/>
+                                        <rect x="188" y="202" width="3.5" height="44" rx="1.7" fill="url(#metalGrad)"/>
+                                    </g>
+
+                                    <g transform="rotate(-13 216 306)">
+                                        <rect x="206" y="154" width="15" height="168" rx="4.5" fill="url(#penDarkGrad)"/>
+                                        <path d="M 206 158 C 206 148, 221 148, 221 158 Z" fill="#2D313B"/>
+                                        <rect x="206" y="186" width="15" height="4.5" fill="url(#metalGrad)"/>
+                                        <rect x="219" y="190" width="3.5" height="48" rx="1.7" fill="url(#metalGrad)"/>
+                                    </g>
+
+                                    <g transform="rotate(-8 238 304)">
+                                        <rect x="232" y="136" width="14" height="184" rx="2" fill="url(#pencilBodyGrad)"/>
+                                        <line x1="236.5" y1="138" x2="236.5" y2="318" stroke="#FFE09C" stroke-opacity="0.45" stroke-width="1.2"/>
+                                        <line x1="241.5" y1="138" x2="241.5" y2="318" stroke="#9C5504" stroke-opacity="0.4" stroke-width="1.2"/>
+                                        <polygon points="232,136 239,108 246,136" fill="url(#pencilWoodGrad)"/>
+                                        <polygon points="236.4,118 239,108 241.6,118" fill="#1C1E24"/>
+                                    </g>
+
+                                    <ellipse cx="220" cy="298" rx="58" ry="12" fill="url(#cupRimGrad)"/>
+                                    <ellipse cx="220" cy="299" rx="50" ry="8.5" fill="#322E2A"/>
+                                    <path d="M 162 298 L 169 480 C 170 491, 270 491, 271 480 L 278 298 C 278 306, 162 306, 162 298 Z" fill="url(#cupGrad)"/>
+                                    <path d="M 178 310 L 182 478" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="6" stroke-linecap="round"/>
+                                    <path d="M 162 298 C 162 306, 278 306, 278 298" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.4"/>
+                                </g>
+
+                                <g class="svg-book-stack">
+                                    <g class="book-bottom">
+                                        <rect x="536" y="440" width="132" height="49" rx="2" fill="url(#pageBlockGrad)"/>
+                                        <rect x="536" y="440" width="132" height="49" fill="url(#pageShadowTop)"/>
+                                        <line x1="542" y1="450" x2="664" y2="450" stroke="#9F917B" stroke-opacity="0.4" stroke-width="1"/>
+                                        <line x1="542" y1="458" x2="664" y2="458" stroke="#9F917B" stroke-opacity="0.35" stroke-width="1"/>
+                                        <line x1="542" y1="466" x2="664" y2="466" stroke="#9F917B" stroke-opacity="0.4" stroke-width="1"/>
+                                        <line x1="542" y1="474" x2="664" y2="474" stroke="#9F917B" stroke-opacity="0.35" stroke-width="1"/>
+                                        <line x1="542" y1="482" x2="664" y2="482" stroke="#9F917B" stroke-opacity="0.4" stroke-width="1"/>
+
+                                        <path d="M 248 436 L 672 436 C 676 436, 676 441, 672 441 L 538 441 L 538 489 L 672 489 C 676 489, 676 494, 672 494 L 248 494 C 239 494, 239 436, 248 436 Z" fill="url(#bookBottomSpine)"/>
+                                        <rect x="258" y="437" width="3" height="56" fill="#FFFFFF" fill-opacity="0.08"/>
+                                        <rect x="532" y="437" width="3" height="56" fill="#000000" fill-opacity="0.35"/>
+                                        <line x1="246" y1="438" x2="672" y2="438" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+
+                                        <g stroke="#E3DDD0" stroke-width="1.4" stroke-opacity="0.88" fill="none">
+                                            <circle cx="294" cy="465" r="10.5"/>
+                                            <ellipse cx="294" cy="465" rx="5" ry="10.5"/>
+                                            <line x1="283.5" y1="465" x2="304.5" y2="465"/>
+                                            <path d="M 285.5 459.5 C 291 461.5, 297 461.5, 302.5 459.5"/>
+                                            <path d="M 285.5 470.5 C 291 468.5, 297 468.5, 302.5 470.5"/>
+                                        </g>
+                                        <text x="318" y="470.5" fill="#E6E0D4" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="600" letter-spacing="1.4">NOVA EDUCATION</text>
+                                    </g>
+
+                                    <g class="book-middle">
+                                        <rect x="550" y="384" width="124" height="47" rx="2" fill="url(#pageBlockGrad)"/>
+                                        <rect x="550" y="384" width="124" height="47" fill="url(#pageShadowTop)"/>
+                                        <line x1="556" y1="393" x2="670" y2="393" stroke="#9F917B" stroke-opacity="0.4" stroke-width="1"/>
+                                        <line x1="556" y1="402" x2="670" y2="402" stroke="#9F917B" stroke-opacity="0.35" stroke-width="1"/>
+                                        <line x1="556" y1="411" x2="670" y2="411" stroke="#9F917B" stroke-opacity="0.4" stroke-width="1"/>
+                                        <line x1="556" y1="420" x2="670" y2="420" stroke="#9F917B" stroke-opacity="0.35" stroke-width="1"/>
+
+                                        <path d="M 260 380 L 678 380 C 682 380, 682 385, 678 385 L 552 385 L 552 431 L 678 431 C 682 431, 682 436, 678 436 L 260 436 C 251 436, 251 380, 260 380 Z" fill="url(#bookBlueSpine)"/>
+                                        <rect x="272" y="381" width="3" height="54" fill="#FFFFFF" fill-opacity="0.16"/>
+                                        <rect x="546" y="381" width="3" height="54" fill="#031668" fill-opacity="0.45"/>
+                                        <line x1="258" y1="382" x2="678" y2="382" stroke="#92B8FF" stroke-opacity="0.4" stroke-width="1"/>
+
+                                        <text x="406" y="413.5" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="14.5" font-weight="700" letter-spacing="2.4">LEARN  ·  GROW  ·  SUCCEED</text>
+                                    </g>
+
+                                    <g class="book-top">
+                                        <rect x="530" y="331" width="116" height="44" rx="2" fill="url(#pageBlockGrad)"/>
+                                        <rect x="530" y="331" width="116" height="44" fill="url(#pageShadowTop)"/>
+                                        <line x1="536" y1="340" x2="642" y2="340" stroke="#9F917B" stroke-opacity="0.4" stroke-width="1"/>
+                                        <line x1="536" y1="349" x2="642" y2="349" stroke="#9F917B" stroke-opacity="0.35" stroke-width="1"/>
+                                        <line x1="536" y1="358" x2="642" y2="358" stroke="#9F917B" stroke-opacity="0.4" stroke-width="1"/>
+                                        <line x1="536" y1="367" x2="642" y2="367" stroke="#9F917B" stroke-opacity="0.35" stroke-width="1"/>
+
+                                        <path d="M 294 326 L 650 326 C 654 326, 654 331, 650 331 L 532 331 L 532 375 L 650 375 C 654 375, 654 380, 650 380 L 294 380 C 285 380, 285 326, 294 326 Z" fill="url(#bookTopSpine)"/>
+                                        <rect x="306" y="327" width="3" height="52" fill="#FFFFFF" fill-opacity="0.1"/>
+                                        <rect x="526" y="327" width="3" height="52" fill="#000000" fill-opacity="0.35"/>
+                                        <line x1="292" y1="328" x2="650" y2="328" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+
+                                        <g fill="#EAE3D5">
+                                            <polygon points="354,344 372,351 354,358 336,351"/>
+                                            <path d="M 343 355.5 L 343 362.5 C 343 365, 365 365, 365 362.5 L 365 355.5 L 354 360 Z" fill-opacity="0.9"/>
+                                            <line x1="370" y1="352" x2="370" y2="363" stroke="#EAE3D5" stroke-width="1.6"/>
+                                            <circle cx="370" cy="364" r="1.8"/>
+                                        </g>
+                                        <text x="386" y="359" fill="#F2ECE0" font-family="Georgia, serif" font-size="20" font-weight="400" letter-spacing="0.4">Knowledge</text>
+                                    </g>
+                                </g>
+
+                                <g class="svg-open-book">
+                                    <path d="M 214 326 C 296 318, 394 318, 452 329 C 512 318, 614 318, 708 327 L 705 335 C 612 328, 514 328, 452 338 C 392 328, 298 328, 217 334 Z" fill="url(#openCoverGrad)"/>
+
+                                    <path d="M 234 321 C 304 307, 390 307, 450 324 L 448 329 C 388 318, 304 318, 232 326 Z" fill="#D5C4A7"/>
+                                    <path d="M 454 324 C 516 307, 608 307, 686 322 L 688 327 C 608 318, 516 318, 456 329 Z" fill="#CEBC9E"/>
+
+                                    <g class="static-pages-base">
+                                        <path d="M 451 323 C 396 292, 312 276, 238 286 L 246 314 C 314 302, 394 304, 451 325 Z" fill="url(#pageLeftOuter)" stroke="#B7A384" stroke-width="0.8"/>
+                                        <path d="M 451 322 C 398 274, 326 244, 254 248 L 272 284 C 334 274, 398 288, 451 324 Z" fill="url(#pageLeftOuter)" stroke="#BBA788" stroke-width="0.8"/>
+                                        <path d="M 453 323 C 510 292, 598 276, 680 286 L 672 314 C 598 302, 512 304, 453 325 Z" fill="url(#pageRightOuter)" stroke="#B7A384" stroke-width="0.8"/>
+                                        <path d="M 453 322 C 510 274, 588 242, 662 246 L 642 284 C 578 274, 510 288, 453 324 Z" fill="url(#pageRightOuter)" stroke="#BBA788" stroke-width="0.8"/>
+                                    </g>
+
+                                    <g id="flippedLeftGroup"></g>
+
+                                    <g id="unflippedRightGroup">
+                                        <g class="flip-page" data-page="5">
+                                            <path d="M 452 321 C 504 260, 566 218, 636 212 L 614 264 C 556 266, 502 286, 452 323 Z" fill="url(#flipLeafB)" stroke="#C6B294" stroke-width="0.9"/>
+                                            <g stroke="#9B896D" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round">
+                                                <path d="M 508 266 L 604 236"/>
+                                                <path d="M 502 278 L 598 250"/>
+                                                <path d="M 494 290 L 586 264"/>
+                                            </g>
+                                        </g>
+
+                                        <g class="flip-page" data-page="4">
+                                            <path d="M 452 320 C 502 254, 560 208, 630 202 L 604 256 C 548 258, 498 282, 452 322 Z" fill="url(#flipLeafA)" stroke="#C8B69A" stroke-width="0.9"/>
+                                            <g stroke="#9B896D" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round">
+                                                <path d="M 506 258 L 598 226"/>
+                                                <path d="M 498 270 L 592 240"/>
+                                                <path d="M 492 282 L 580 254"/>
+                                            </g>
+                                        </g>
+
+                                        <g class="flip-page" data-page="3">
+                                            <path d="M 452 320 C 498 248, 550 198, 616 190 L 586 248 C 534 254, 492 280, 452 321 Z" fill="url(#flipLeafB)" stroke="#C8B69A" stroke-width="0.9"/>
+                                            <g stroke="#9B896D" stroke-opacity="0.36" stroke-width="1.2" stroke-linecap="round">
+                                                <path d="M 502 248 L 588 214"/>
+                                                <path d="M 496 260 L 582 228"/>
+                                                <path d="M 488 274 L 570 244"/>
+                                            </g>
+                                        </g>
+
+                                        <g class="flip-page" data-page="2">
+                                            <path d="M 452 319 C 492 242, 538 188, 600 176 L 564 242 C 520 252, 484 278, 452 320 Z" fill="url(#flipLeafA)" stroke="#D0BFA4" stroke-width="0.95"/>
+                                            <g stroke="#9B896D" stroke-opacity="0.36" stroke-width="1.2" stroke-linecap="round">
+                                                <path d="M 498 238 L 574 202"/>
+                                                <path d="M 492 250 L 568 216"/>
+                                                <path d="M 484 264 L 558 232"/>
+                                            </g>
+                                        </g>
+
+                                        <g class="flip-page" data-page="1">
+                                            <path d="M 452 319 C 484 236, 524 178, 580 162 L 540 238 C 504 250, 476 280, 452 320 Z" fill="url(#flipLeafA)" stroke="#D4C4AA" stroke-width="1"/>
+                                            <g stroke="#8F7C60" stroke-opacity="0.38" stroke-width="1.25" stroke-linecap="round">
+                                                <path d="M 492 226 L 558 188"/>
+                                                <path d="M 486 240 L 552 204"/>
+                                                <path d="M 480 254 L 544 220"/>
+                                                <path d="M 474 268 L 534 236"/>
+                                            </g>
+                                        </g>
+                                    </g>
+
+                                    <ellipse cx="452" cy="326" rx="14" ry="5" fill="#18161A" fill-opacity="0.72"/>
+                                </g>
+
+                                <g class="svg-crystal">
+                                    <polygon points="692,384 650,410 684,432" fill="url(#crystalBright)"/>
+                                    <polygon points="692,384 684,432 734,406" fill="#2A6EFF"/>
+                                    <polygon points="650,410 636,446 684,432" fill="#4C91FF"/>
+                                    <polygon points="636,446 654,478 684,432" fill="#0E44E8"/>
+                                    <polygon points="684,432 654,478 698,466" fill="url(#crystalMid)"/>
+                                    <polygon points="684,432 698,466 734,406" fill="#0B3AD6"/>
+                                    <polygon points="734,406 698,466 746,442" fill="#1A58FA"/>
+                                    <polygon points="746,442 698,466 734,476" fill="url(#crystalDeep)"/>
+                                    <polygon points="654,478 692,496 698,466" fill="#05218F"/>
+                                    <polygon points="698,466 692,496 734,476" fill="#031259"/>
+
+                                    <g stroke="#96C5FF" stroke-opacity="0.45" stroke-width="1.1" stroke-linejoin="round">
+                                        <polyline points="650,410 692,384 734,406 746,442 734,476 692,496 654,478 636,446 650,410"/>
+                                        <line x1="692" y1="384" x2="684" y2="432"/>
+                                        <line x1="650" y1="410" x2="684" y2="432"/>
+                                        <line x1="636" y1="446" x2="684" y2="432"/>
+                                        <line x1="654" y1="478" x2="684" y2="432"/>
+                                        <line x1="734" y1="406" x2="684" y2="432"/>
+                                        <line x1="684" y1="432" x2="698" y2="466"/>
+                                        <line x1="734" y1="406" x2="698" y2="466"/>
+                                        <line x1="746" y1="442" x2="698" y2="466"/>
+                                        <line x1="734" y1="476" x2="698" y2="466"/>
+                                        <line x1="692" y1="496" x2="698" y2="466"/>
+                                        <line x1="654" y1="478" x2="698" y2="466"/>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <div class="hero-left">
+                            <p class="hero-lead">
+                                Ingliz tili, matematika va IT — maqsading sari aniq qadam.
+                            </p>
+                            <div class="hero-cta-group">
+                                <a href="#courses" class="btn btn-primary btn-lg">
+                                    <span>Kurslarni ko‘rish</span>
+                                    <i class="ri-arrow-right-line"></i>
+                                </a>
+                                <span class="hero-subnote">1-dars bepul</span>
+                            </div>
+                        </div>
+
+                        <div class="hero-right">
+                            <div class="hero-stat-box">
+                                <div class="hero-stat-value">5 000+</div>
+                                <p class="hero-stat-label">o‘quvchi<br>yangi marralar sari</p>
+                            </div>
+                            <div class="page-scroll-pill">
+                                <i class="ri-book-open-line"></i>
+                                <span id="bookPageIndicator">Varaq 0 / 5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-bottom-bar">
+                    <div class="container">
+                        <div class="hero-tracks">
+                            <a href="#courses" class="track-item"><i class="ri-translate-2"></i> ENGLISH</a>
+                            <span class="v-sep"></span>
+                            <a href="#courses" class="track-item"><i class="ri-calculator-line"></i> MATEMATIKA</a>
+                            <span class="v-sep"></span>
+                            <a href="#courses" class="track-item"><i class="ri-code-s-slash-line"></i> IT &amp; CODING</a>
+                            <span class="v-sep"></span>
+                            <a href="#courses" class="track-item"><i class="ri-award-line"></i> IELTS</a>
+                        </div>
+                        <div class="hero-location">
+                            <i class="ri-map-pin-fill"></i>
+                            <span>NAMANGAN · O‘ZBEKISTON</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="section section-light">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-title-block">
+                        <span class="section-tag">
+                            <i class="ri-book-2-line"></i>
+                            01 / YO'NALISHLAR
+                        </span>
+                        <h2 class="section-title">ENG TALABGIR<br>KURSLAR</h2>
+                    </div>
+                    <div class="section-side">
+                        <p class="section-desc">
+                            Har bir yo'nalish amaliyot, haftalik testlar va kuchli ustozlar nazorati asosida o'tiladi.
+                        </p>
+                        <button id="showAllCoursesBtn" class="btn btn-outline" type="button">
+                            <span>Barcha kurslar</span>
+                            <i class="ri-arrow-right-line"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hairline reveal"></div>
+
+                <div class="courses-toolbar reveal">
+                    <div class="filter-pills">
+                        <button class="filter-btn active" type="button" data-category="all">
+                            <i class="ri-apps-2-line"></i> Barchasi
+                        </button>
+                        <button class="filter-btn" type="button" data-category="language">
+                            <i class="ri-translate-2"></i> Tillar
+                        </button>
+                        <button class="filter-btn" type="button" data-category="math">
+                            <i class="ri-calculator-line"></i> Matematika
+                        </button>
+                        <button class="filter-btn" type="button" data-category="it">
+                            <i class="ri-terminal-box-line"></i> IT &amp; Coding
+                        </button>
+                        <button class="filter-btn" type="button" data-category="exam">
+                            <i class="ri-medal-line"></i> Imtihonlar
+                        </button>
+                    </div>
+                    <div class="search-box">
+                        <i class="ri-search-line"></i>
+                        <input id="courseSearch" type="text" placeholder="Kurs qidirish (IELTS, Python)...">
+                    </div>
+                </div>
+
+                <div id="coursesGrid" class="courses-grid reveal"></div>
+
+                <div id="coursesEmpty" class="empty-state hidden">
+                    <i class="ri-search-eye-line"></i>
+                    <p>So'rovingiz bo'yicha kurs topilmadi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="results" class="section section-dark">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-title-block">
+                        <span class="section-tag">
+                            <i class="ri-bar-chart-grouped-line"></i>
+                            02 / NATIJALAR
+                        </span>
+                        <h2 class="section-title">REAL NATIJALAR<br>VA YUTUQLAR</h2>
+                    </div>
+                    <div class="section-side">
+                        <p class="section-desc">
+                            O'quvchilarimizning xalqaro sertifikatlari va nufuzli universitetlarga kirish ko'rsatkichlari.
+                        </p>
+                        <a href="#reviews" class="btn btn-outline-light">
+                            <span>Natijalarni ko'rish</span>
+                            <i class="ri-arrow-right-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hairline hairline-dark reveal"></div>
+
+                <div class="stats-row reveal">
+                    <div class="stat-col">
+                        <div class="stat-big">
+                            <span class="stat-number" data-target="95" data-decimal="false">0</span><span class="accent-symbol">%</span>
+                        </div>
+                        <p class="stat-caption">
+                            <i class="ri-graduation-cap-line"></i>
+                            Oliygohga kirish ko'rsatkichi
+                        </p>
+                    </div>
+                    <div class="stat-col">
+                        <div class="stat-big">
+                            <span class="stat-number" data-target="8.0" data-decimal="true">0.0</span><span class="accent-symbol">+</span>
+                        </div>
+                        <p class="stat-caption">
+                            <i class="ri-award-line"></i>
+                            Eng yuqori IELTS natijasi
+                        </p>
+                    </div>
+                    <div class="stat-col">
+                        <div class="stat-big">
+                            <span class="stat-number" data-target="5000" data-decimal="false">0</span><span class="accent-symbol">+</span>
+                        </div>
+                        <p class="stat-caption">
+                            <i class="ri-team-line"></i>
+                            Muvaffaqiyatli bitiruvchilar
+                        </p>
+                    </div>
+                </div>
+
+                <div class="hairline hairline-dark reveal"></div>
+
+                <div class="achievements-grid reveal">
+                    <article class="achievement-card">
+                        <span class="pill-badge">
+                            <i class="ri-verified-badge-line"></i>
+                            IELTS 8.0
+                        </span>
+                        <h3>XALQARO SERTIFIKAT</h3>
+                        <p>320+ yuqori natija va rasmiy CEFR darajalari</p>
+                        <a href="#courses" class="card-link">
+                            <span>Batafsil</span>
+                            <i class="ri-arrow-right-line"></i>
+                        </a>
+                    </article>
+
+                    <article class="achievement-card">
+                        <span class="pill-badge">
+                            <i class="ri-code-box-line"></i>
+                            IT &amp; CODING
+                        </span>
+                        <h3>REAL LOYIHALAR</h3>
+                        <p>Har bir bitiruvchida tayyor amaliy portfolio</p>
+                        <a href="#courses" class="card-link">
+                            <span>Batafsil</span>
+                            <i class="ri-arrow-right-line"></i>
+                        </a>
+                    </article>
+
+                    <article class="achievement-card featured">
+                        <span class="pill-badge pill-white">
+                            <i class="ri-trophy-line"></i>
+                            GRANT 100%
+                        </span>
+                        <h3>TOP UNIVERSITETLAR</h3>
+                        <p>Mahalliy va xorijiy nufuzli OTMlarga grant asosida qabul</p>
+                        <a href="#contact" class="card-link link-white">
+                            <span>Batafsil</span>
+                            <i class="ri-arrow-right-line"></i>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="mentors" class="section section-light">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-title-block">
+                        <span class="section-tag">
+                            <i class="ri-user-star-line"></i>
+                            03 / USTOZLAR
+                        </span>
+                        <h2 class="section-title">TAJRIBALI<br>MENTORLAR</h2>
+                    </div>
+                    <div class="section-side">
+                        <p class="section-desc">
+                            O'z sohasida real amaliy tajriba va xalqaro sertifikatlarga ega kuchli ustozlar jamoasi.
+                        </p>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Ustoz bilan bog'lanish</span>
+                            <i class="ri-arrow-right-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hairline reveal"></div>
+
+                <div id="mentorsGrid" class="mentors-grid reveal"></div>
+            </div>
+        </section>
+
+        <section id="method" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-title-block">
+                        <span class="section-tag">
+                            <i class="ri-flow-chart"></i>
+                            04 / METODIKA
+                        </span>
+                        <h2 class="section-title">TIZIMLI O'QITISH<br>BOSQICHLARI</h2>
+                    </div>
+                    <div class="section-side">
+                        <p class="section-desc">
+                            Har bir o'quvchi aniq reja asosida boshlang'ich darajadan yakuniy natijagacha olib boriladi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="hairline reveal"></div>
+
+                <div class="method-progress-wrap reveal">
+                    <div class="method-progress-track">
+                        <div id="methodProgressFill" class="method-progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="method-steps reveal">
+                    <button class="method-step active" type="button" data-step="1">
+                        <span class="step-num">01</span>
+                        <i class="ri-stethoscope-line step-icon"></i>
+                        <h4>DIAGNOSTIKA</h4>
+                        <p>Bepul daraja aniqlash</p>
+                    </button>
+                    <button class="method-step" type="button" data-step="2">
+                        <span class="step-num">02</span>
+                        <i class="ri-laptop-line step-icon"></i>
+                        <h4>AMALIY DARSLAR</h4>
+                        <p>70% real mashg'ulot</p>
+                    </button>
+                    <button class="method-step" type="button" data-step="3">
+                        <span class="step-num">03</span>
+                        <i class="ri-file-list-3-line step-icon"></i>
+                        <h4>HAFTALIK MOCK</h4>
+                        <p>Doimiy natija tahlili</p>
+                    </button>
+                    <button class="method-step" type="button" data-step="4">
+                        <span class="step-num">04</span>
+                        <i class="ri-medal-2-line step-icon"></i>
+                        <h4>REAL NATIJA</h4>
+                        <p>Sertifikat va karyera</p>
+                    </button>
+                </div>
+
+                <div class="method-detail-card reveal">
+                    <div class="method-detail-left">
+                        <span id="methodDetailBadge" class="pill-badge">BOSQICH 01</span>
+                        <h3 id="methodDetailTitle">Boshlang'ich darajani aniq baholash</h3>
+                        <p id="methodDetailDesc">
+                            O'qishni boshlashdan avval yozma va og'zaki test orqali kuchli va rivojlantirish kerak bo'lgan jihatlaringiz aniqlanadi.
+                        </p>
+                    </div>
+                    <ul id="methodDetailList" class="method-detail-list"></ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="section section-light">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-title-block">
+                        <span class="section-tag">
+                            <i class="ri-chat-quote-line"></i>
+                            05 / FIKRLAR
+                        </span>
+                        <h2 class="section-title">O'QUVCHILAR<br>FIKRI</h2>
+                    </div>
+                    <div class="section-side">
+                        <p class="section-desc">
+                            Kurslarimizni muvaffaqiyatli yakunlagan talabalarning real taassurotlari va natijalari.
+                        </p>
+                        <div class="review-controls">
+                            <button id="prevReviewBtn" class="icon-btn" type="button" aria-label="Oldingi fikrlar">
+                                <i class="ri-arrow-left-line"></i>
+                            </button>
+                            <button id="nextReviewBtn" class="icon-btn" type="button" aria-label="Keyingi fikrlar">
+                                <i class="ri-arrow-right-line"></i>
+                            </button>
+                            <button id="loadApiReviewsBtn" class="btn btn-outline" type="button">
+                                <i class="ri-refresh-line"></i>
+                                <span>Yangi fikrlar</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hairline reveal"></div>
+
+                <p id="reviewStatus" class="status-note hidden"></p>
+                <div id="reviewsGrid" class="reviews-grid reveal">
+                    <article class="review-card">
+                        <div>
+                            <div class="review-stars">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                            <p class="review-text">
+                                "To'rt oy ichida 5.5 darajadan 7.5 ballga chiqdim. Har haftalik mock imtihonlar va writing tahlillari juda katta foyda berdi."
+                            </p>
+                        </div>
+                        <div class="review-author">
+                            <div class="review-meta">
+                                <img class="review-avatar-img" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=240&q=80" alt="Sardorbek Olimov" loading="lazy">
+                                <div>
+                                    <strong>Sardorbek Olimov</strong>
+                                    <span>IELTS Intensiv</span>
+                                </div>
+                            </div>
+                            <span class="review-score">IELTS 7.5</span>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div>
+                            <div class="review-stars">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                            <p class="review-text">
+                                "Noldan HTML, CSS va JavaScript o'rganib, kurs oxirida 5 ta tayyor loyiha bilan birinchi buyurtmamni oldim."
+                            </p>
+                        </div>
+                        <div class="review-author">
+                            <div class="review-meta">
+                                <img class="review-avatar-img" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&q=80" alt="Madina Xolmatova" loading="lazy">
+                                <div>
+                                    <strong>Madina Xolmatova</strong>
+                                    <span>IT &amp; Coding</span>
+                                </div>
+                            </div>
+                            <span class="review-score">Frontend Dev</span>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div>
+                            <div class="review-stars">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                            <p class="review-text">
+                                "Mavzular tartibli tushuntiriladi, tushunmagan misollarni mentor bilan darsdan tashqari ham ko'rib chiqish mumkin."
+                            </p>
+                        </div>
+                        <div class="review-author">
+                            <div class="review-meta">
+                                <img class="review-avatar-img" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=240&q=80" alt="Bekzod Rustamov" loading="lazy">
+                                <div>
+                                    <strong>Bekzod Rustamov</strong>
+                                    <span>Matematika DTM</span>
+                                </div>
+                            </div>
+                            <span class="review-score">Grant 100%</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-title-block">
+                        <span class="section-tag">
+                            <i class="ri-price-tag-3-line"></i>
+                            06 / TARIFLAR
+                        </span>
+                        <h2 class="section-title">QULAY TO'LOV<br>REJALARI</h2>
+                    </div>
+                    <div class="section-side">
+                        <p id="pricingSavingsNote" class="section-desc">
+                            O'zingizga qulay o'qish formatini tanlang. Birinchi sinov darsi barcha tariflarda bepul.
+                        </p>
+                        <div class="billing-switch">
+                            <button class="billing-btn active" type="button" data-plan="monthly">Oylik</button>
+                            <button class="billing-btn" type="button" data-plan="quarterly">3 oylik (-15%)</button>
+                            <button class="billing-btn" type="button" data-plan="full">To'liq (-25%)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hairline reveal"></div>
+
+                <div id="pricingGrid" class="pricing-grid reveal"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-dark">
+            <div class="container">
+                <div class="contact-layout reveal">
+                    <div class="contact-info">
+                        <span class="section-tag">
+                            <i class="ri-send-plane-line"></i>
+                            07 / ALOQA VA QABUL
+                        </span>
+                        <h2 class="section-title">BIRINCHI DARSGA<br>YOZILING</h2>
+                        <p class="section-desc">
+                            Ma'lumotlaringizni qoldiring — mutaxassisimiz 15 daqiqa ichida bog'lanib, sizga mos guruh va dars jadvalini tanlab beradi.
+                        </p>
+
+                        <div class="contact-cards">
+                            <div class="contact-item">
+                                <span class="contact-icon"><i class="ri-map-pin-2-line"></i></span>
+                                <div>
+                                    <strong>Manzil</strong>
+                                    <span>Namangan shahri, Yangi Namangan tumani</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon"><i class="ri-phone-line"></i></span>
+                                <div>
+                                    <strong>Telefon</strong>
+                                    <span>+998 90 555 24 24</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon"><i class="ri-time-line"></i></span>
+                                <div>
+                                    <strong>Ish vaqti</strong>
+                                    <span>Dushanba — Shanba, 08:30 — 20:30</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="recentAppsBox" class="recent-apps hidden">
+                            <div class="recent-apps-head">
+                                <span><i class="ri-history-line"></i> So'nggi arizalaringiz</span>
+                                <button id="clearAppsBtn" class="text-btn" type="button">Tozalash</button>
+                            </div>
+                            <ul id="recentAppsList" class="recent-apps-list"></ul>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrap">
+                        <form id="trialForm" class="trial-form" novalidate>
+                            <div class="form-group">
+                                <label for="studentName">
+                                    <i class="ri-user-line"></i> Ism va familiya
+                                </label>
+                                <input id="studentName" type="text" placeholder="Masalan: Sardor Karimov">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="studentPhone">
+                                        <i class="ri-smartphone-line"></i> Telefon raqam
+                                    </label>
+                                    <input id="studentPhone" type="tel" placeholder="+998 90 123 45 67">
+                                </div>
+                                <div class="form-group">
+                                    <label for="studentAge">
+                                        <i class="ri-calendar-line"></i> Yoshingiz
+                                    </label>
+                                    <input id="studentAge" type="number" placeholder="16">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="studentCourse">
+                                    <i class="ri-book-open-line"></i> Yo'nalishni tanlang
+                                </label>
+                                <select id="studentCourse">
+                                    <option value="">Yo'nalish tanlang...</option>
+                                    <option value="ENGLISH">ENGLISH — General &amp; Speaking</option>
+                                    <option value="MATEMATIKA">MATEMATIKA — DTM &amp; Olimpiada</option>
+                                    <option value="IT & CODING">IT &amp; CODING — Frontend &amp; Python</option>
+                                    <option value="IELTS">IELTS — 7.0+ Maqsadli kurs</option>
+                                    <option value="CEFR MULTILEVEL">CEFR MULTILEVEL — B2 / C1</option>
+                                    <option value="SAT MATH">SAT MATH — Xalqaro tayyorgarlik</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="studentGoal">
+                                    <i class="ri-flag-line"></i> Maqsadingiz (ixtiyoriy)
+                                </label>
+                                <textarea id="studentGoal" rows="3" placeholder="Masalan: IELTS 7.5 olish yoki Frontend dasturchi bo'lish"></textarea>
+                            </div>
+
+                            <p id="formMessage" class="form-message"></p>
+
+                            <button id="submitBtn" class="btn btn-primary btn-full" type="submit">
+                                <span>Bepul sinov darsiga yozilish</span>
+                                <i class="ri-arrow-right-up-line"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand-col">
+                    <a href="#home" class="brand brand-footer">
+                        <span class="brand-mark"><i class="ri-compass-3-fill"></i></span>
+                        <span class="brand-text">NOVA EDUCATION</span>
+                    </a>
+                    <p>
+                        Namangandagi zamonaviy ta'lim markazi. Ingliz tili, matematika, IELTS va IT yo'nalishlarida tizimli natija.
+                    </p>
+                    <div class="social-links">
+                        <a href="#contact" aria-label="Telegram"><i class="ri-telegram-2-fill"></i></a>
+                        <a href="#contact" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                        <a href="#contact" aria-label="YouTube"><i class="ri-youtube-fill"></i></a>
+                        <a href="#contact" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Bo'limlar</h4>
+                    <a href="#home"><i class="ri-arrow-right-s-line"></i> Bosh sahifa</a>
+                    <a href="#courses"><i class="ri-arrow-right-s-line"></i> Kurslar</a>
+                    <a href="#results"><i class="ri-arrow-right-s-line"></i> Natijalar</a>
+                    <a href="#mentors"><i class="ri-arrow-right-s-line"></i> Ustozlar</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Ta'lim</h4>
+                    <a href="#method"><i class="ri-arrow-right-s-line"></i> O'qitish metodikasi</a>
+                    <a href="#reviews"><i class="ri-arrow-right-s-line"></i> O'quvchilar fikri</a>
+                    <a href="#pricing"><i class="ri-arrow-right-s-line"></i> To'lov tariflari</a>
+                    <a href="#contact"><i class="ri-arrow-right-s-line"></i> Bepul sinov darsi</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Yo'nalishlar</h4>
+                    <a href="#courses"><i class="ri-translate-2"></i> English &amp; Speaking</a>
+                    <a href="#courses"><i class="ri-calculator-line"></i> Matematika &amp; SAT</a>
+                    <a href="#courses"><i class="ri-code-s-slash-line"></i> Frontend &amp; Python</a>
+                    <a href="#courses"><i class="ri-award-line"></i> IELTS &amp; CEFR</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 NOVA EDUCATION. Barcha huquqlar himoyalangan.</span>
+                <span><i class="ri-map-pin-line"></i> Namangan · O'zbekiston</span>
+            </div>
+        </div>
+    </footer>
+
+    <div id="courseModal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog">
+            <button id="closeCourseModal" class="modal-close" type="button" aria-label="Yopish">
+                <i class="ri-close-line"></i>
+            </button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <div id="savedModal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog">
+            <button id="closeSavedModal" class="modal-close" type="button" aria-label="Yopish">
+                <i class="ri-close-line"></i>
+            </button>
+            <div class="saved-header">
+                <span class="section-tag"><i class="ri-bookmark-3-line"></i> TANLANGANLAR</span>
+                <h3>Saqlangan kurslaringiz</h3>
+            </div>
+            <div id="savedList" class="saved-list"></div>
+            <div class="saved-footer">
+                <div>
+                    <span class="saved-total-label">Oylik jami:</span>
+                    <strong id="savedTotalPrice">0 so'm</strong>
+                </div>
+                <button id="clearSavedBtn" class="btn btn-outline" type="button">
+                    <i class="ri-delete-bin-line"></i> Tozalash
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <button id="backToTop" class="back-to-top" type="button" aria-label="Tepaga qaytish">
+        <i class="ri-arrow-up-line"></i>
+    </button>
+
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
